@@ -1,13 +1,12 @@
-# Titanic Survival Analysis using Python
 https://roadmap.sh/projects/titanic-eda-python
-
-## 📌 Project Overview
+Titanic Survival Analysis using Python
+📌 Project Overview
 
 This project focuses on performing Exploratory Data Analysis (EDA) on the Titanic passenger dataset using Python, Pandas, NumPy, Matplotlib, and Seaborn. The primary objective is to investigate passenger survival patterns and understand how factors such as gender, passenger class, and age influenced survival outcomes.
 
 The analysis involves inspecting dataset structure, identifying missing values, handling incomplete records, grouping passengers into age categories, calculating survival rates, and visualizing distributions through charts and histograms.
 
-## 🎯 Project Objectives
+🎯 Project Objectives
 
 The project addresses the following analytical tasks:
 
@@ -20,7 +19,7 @@ The project addresses the following analytical tasks:
 7. Create bar charts and histograms to communicate analytical findings.
 8. Document observations and interpret results.
 
-## 📂 Dataset Information
+📂 Dataset Information
 
 - **Dataset:** Titanic Passenger Dataset
 - **Total Records:** 891
@@ -28,7 +27,7 @@ The project addresses the following analytical tasks:
 - **Target Variable:** Survived
 - **Survival Encoding:** 1 = Survived, 0 = Did Not Survive
 
-### Key Dataset Columns
+Key Dataset Columns
 
 | Column | Description |
 |---|---|
@@ -45,7 +44,7 @@ The project addresses the following analytical tasks:
 | Cabin | Cabin identification |
 | Embarked | Port of embarkation |
 
-## 🛠️ Tools & Technologies
+🛠️ Tools & Technologies
 
 - Python
 - Pandas
@@ -55,40 +54,40 @@ The project addresses the following analytical tasks:
 - Google Colab
 - GitHub
 
-## 🔍 Analysis & Methodology
+🔍 Analysis & Methodology
 
-### 1. Data Inspection
+1. Data Inspection
 - Examined dataset dimensions using `shape`.
 - Identified column data types using `dtypes`.
 - Inspected records using `head()`.
 - Evaluated missing values using `isnull().sum()`.
 
-### 2. Missing Value Treatment
+2. Missing Value Treatment
 - Identified missing values in Age, Cabin, and Embarked columns.
 - Used median imputation to handle missing passenger ages.
 - Preserved missing values in columns not required for the survival analysis.
 
-### 3. Survival Analysis by Gender
+3. Survival Analysis by Gender
 - Calculated survival percentages for male and female passengers.
 - Compared survival rates using Pandas aggregation.
 - Visualized differences using bar charts.
 
-### 4. Survival Analysis by Passenger Class
+4. Survival Analysis by Passenger Class
 - Grouped passengers into first, second, and third classes.
 - Calculated class-wise survival rates.
 - Compared survival outcomes across passenger classes.
 
-### 5. Age Group Analysis
+5. Age Group Analysis
 - Created age categories using `pd.cut()`.
 - Classified passengers into Child, Teenager, Young Adult, Adult, and Senior groups.
 - Calculated survival rates for each age group.
 
-### 6. Relative Frequency Analysis
+ 6. Relative Frequency Analysis
 - Used `pd.crosstab()` with `normalize='columns'` to compare passenger distributions among survivors and non-survivors.
 - Evaluated gender, passenger class, and age group distributions.
 - Presented comparisons using percentage-based visualizations.
 
-### 7. Data Visualization
+7. Data Visualization
 Created bar charts and histograms to analyze:
 - Survival rates by gender.
 - Survival rates by passenger class.
@@ -96,9 +95,9 @@ Created bar charts and histograms to analyze:
 - Relative frequency distributions of survivors and non-survivors.
 - Age distribution among survivors and non-survivors.
 
-## 📊 Key Findings
+📊 Key Findings
 
-### Survival Rate by Gender
+ Survival Rate by Gender
 
 | Gender | Survival Rate |
 |---|---:|
@@ -107,7 +106,7 @@ Created bar charts and histograms to analyze:
 
 Female passengers had considerably higher survival rates than male passengers.
 
-### Survival Rate by Passenger Class
+ Survival Rate by Passenger Class
 
 | Passenger Class | Survival Rate |
 |---|---:|
