@@ -1,7 +1,5 @@
-[[https://roadmap.sh/projects/titanic-eda-python](https://roadmap.sh/projects/titanic-eda-python)
-](https://roadmap.sh/projects/titanic-eda-python)
 
-Titanic Survival Analysis using Python
+Titanic Survival Analysis using Python URL: https://roadmap.sh/projects/titanic-eda-python
 📌 Project Overview
 
 This project focuses on performing Exploratory Data Analysis (EDA) on the Titanic passenger dataset using Python, Pandas, NumPy, Matplotlib, and Seaborn. The primary objective is to investigate passenger survival patterns and understand how factors such as gender, passenger class, and age influenced survival outcomes.
